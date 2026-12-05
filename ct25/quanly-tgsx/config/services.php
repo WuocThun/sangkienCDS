@@ -23,7 +23,15 @@ return [
         'secret' => env('AWS_SECRET_ACCESS_KEY'),
         'region' => env('AWS_DEFAULT_REGION', 'us-east-1'),
     ],
-
+'google_sheets' => [
+    'spreadsheet_id' => env('GOOGLE_SHEETS_ID'),
+    'credentials' => base_path(
+        env(
+            'GOOGLE_SHEETS_CREDENTIALS',
+            'storage/app/google/service-account.json'
+        )
+    ),
+],
     'resend' => [
         'key' => env('RESEND_KEY'),
     ],

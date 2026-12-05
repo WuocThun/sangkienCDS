@@ -2,11 +2,24 @@
 
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\GoogleSheetController;
 
 Route::get('/', function () {
     return view('welcome');
 });
 
+Route::get('/test-google-sheet', [
+    GoogleSheetController::class,
+    'test'
+]);
+Route::get('/quan-ly-tgsx', [
+    GoogleSheetController::class,
+    'index'
+])->name('tgsx.google-sheets');
+Route::post('/quan-ly-tgsx/luu-hach-toan', [
+    GoogleSheetController::class,
+    'store'
+])->name('tgsx.store');
 Route::get('/dashboard', function () {
     return view('dashboard');
 })->middleware(['auth', 'verified'])->name('dashboard');
