@@ -686,10 +686,47 @@ body {
     <!-- SIDEBAR -->
     <aside class="sidebar">
 
-        <div class="sidebar-brand">
-            <h2>TIỂU ĐOÀN 906</h2>
-            <p>HỆ THỐNG QUẢN LÝ TGSX</p>
-        </div>
+   
+<div class="sidebar-brand">
+    <div class="brand-emblem">906</div>
+    <h2>TIỂU ĐOÀN 906</h2>
+    <p>HỆ THỐNG QUẢN LÝ TGSX</p>
+</div>
+
+<div class="menu-title">DANH MỤC CHỨC NĂNG</div>
+
+<nav class="menu">
+    <a href="{{ route('tgsx.monthly-comparison') }}">
+    <span class="menu-icon">⇄</span>
+    <span class="menu-text">So sánh giữa các tháng</span>
+</a>
+    <a href="{{ url('/quan-ly-tgsx') }}"
+       class="{{ request()->is('quan-ly-tgsx') ? 'active' : '' }}">
+        <span class="menu-icon">▦</span>
+        <span class="menu-text">Tổng quan TGSX</span>
+    </a>
+
+    <a href="{{ url('/quan-ly-tgsx') }}?sheet={{ $activeSheet }}#du-lieu">
+        <span class="menu-icon">▤</span>
+        <span class="menu-text">Sổ theo dõi hạch toán</span>
+    </a>
+
+    <a href="{{ route('tgsx.reports') }}">
+        <span class="menu-icon">▥</span>
+        <span class="menu-text">Báo cáo thống kê</span>
+    </a>
+
+    <a href="">
+        <span class="menu-icon">♧</span>
+        <span class="menu-text">Quản lý đơn vị</span>
+    </a>
+
+    <a href="#ket-noi">
+        <span class="menu-icon">⌘</span>
+        <span class="menu-text">Kết nối dữ liệu</span>
+    </a>
+</nav>
+
 
      
 
