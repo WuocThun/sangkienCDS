@@ -281,7 +281,7 @@ class GoogleSheetController extends Controller
 
         // A-M: dữ liệu hạch toán.
         $accountingRow = [
-            Carbon::parse($validated['date'])->format('j/n'),
+Carbon::parse($validated['date'])->format('Y-m-d'),
             $validated['content'],
             $validated['unit'],
             $donGia,
@@ -310,12 +310,14 @@ class GoogleSheetController extends Controller
             '',                                     // R: Người duyệt
             '',                                     // S: Thời gian duyệt
             '',                                     // T: Ghi chú
+                $validated['sheet'],
+
         ];
 
         try {
             // Ghi duy nhất vào trang tính chờ duyệt.
             $googleSheets->append(
-                "'cho_duyet'!A:T",
+                "'cho_duyet'!A:U",
                 array_merge($accountingRow, $metadata)
             );
 

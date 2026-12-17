@@ -1,6 +1,5 @@
-
 @extends('layouts.app')
-
+@section('title', 'Duyệt đề nghị')
 @section('content')
 <style>
     .approval-page {

@@ -158,4 +158,24 @@ class GoogleSheetsService
 
         return trim($sheet, " \t\n\r\0\x0B'");
     }
+
+/**
+ * Đọc dữ liệu gốc phục vụ báo cáo thống kê.
+ */
+public function readReportRows(string $range): array
+{
+    $response = $this->service
+        ->spreadsheets_values
+        ->get(
+            $this->spreadsheetId,
+            $range,
+            [
+                'valueRenderOption' => 'UNFORMATTED_VALUE',
+                'dateTimeRenderOption' => 'SERIAL_NUMBER',
+            ]
+        );
+
+    return $response->getValues() ?? [];
+}
+
 }

@@ -1,0 +1,47 @@
+.sim3d-page{--g:#1b6545;--ink:#1c3428;--muted:#748178;width:min(1460px,calc(100% - 44px));margin:auto;padding:38px 0 60px;color:var(--ink)}
+.sim3d-head{display:flex;align-items:end;justify-content:space-between;gap:22px;margin-bottom:24px}
+.sim3d-kicker{font-size:10px;font-weight:900;letter-spacing:2px;color:var(--g)}
+.sim3d-head h1{font-size:clamp(27px,3vw,40px);line-height:1.1;margin:10px 0 8px;font-weight:950;color:#183d2c}
+.sim3d-head p{margin:0;color:var(--muted);font-size:13px}
+.sim3d-back{padding:11px 15px;border:1px solid #dbe6de;border-radius:7px;text-decoration:none;color:#24583e;font-size:11px;font-weight:800;white-space:nowrap}
+.sim3d-layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(290px,.75fr);gap:18px}
+.sim3d-viewer,.sim3d-panel{border:1px solid #dfe8e1;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 12px 32px #193b2810}
+.sim3d-bar{height:55px;background:#192b22;color:#e9f1eb;display:flex;align-items:center;justify-content:space-between;padding:0 18px;font-size:10px;font-weight:900;letter-spacing:1px}
+.sim3d-live{display:flex;align-items:center;gap:9px}
+.sim3d-live:before{content:"";width:7px;height:7px;border-radius:50%;background:#78c99b;box-shadow:0 0 0 4px #78c99b20}
+#sim3d-status{color:#c6d4ca;font-size:9px}
+#sim3d-status.is-ready{color:#9de0b5}
+.sim3d-stage{height:510px;position:relative;background:#101a17}
+#simulator-canvas{display:block;width:100%;height:100%;touch-action:none}
+.sim3d-stage-label{position:absolute;left:18px;top:17px;color:#e1ebe4;pointer-events:none}
+.sim3d-stage-label strong{display:block;font-size:10px;letter-spacing:1.4px}
+.sim3d-stage-label span{display:block;margin-top:5px;color:#9bad9f;font-size:10px}
+.sim3d-tip{position:absolute;bottom:15px;left:17px;padding:8px 11px;border:1px solid #ffffff22;border-radius:5px;background:#07110dcc;color:#d5e1d8;font-size:10px;pointer-events:none}
+.sim3d-controls{display:flex;align-items:center;justify-content:center;gap:9px;padding:12px;border-top:1px solid #e8eee9}
+.sim3d-controls button{height:37px;min-width:40px;padding:0 14px;border:1px solid #dce6df;border-radius:6px;background:white;color:#28583e;font-size:11px;font-weight:900;cursor:pointer}
+.sim3d-controls button:hover{background:#edf5ef;border-color:#8bb49a}
+.sim3d-controls #sim3d-home{min-width:155px}
+.sim3d-panel{padding:22px}
+.sim3d-panel-title{display:flex;align-items:center;gap:12px;padding-bottom:18px;border-bottom:1px solid #e8eee9}
+.sim3d-index{width:40px;height:40px;display:grid;place-items:center;border-radius:8px;background:#eaf3ed;color:#276344;font-weight:900}
+.sim3d-panel-title h2{margin:0 0 4px;font-size:13px;font-weight:950}
+.sim3d-panel-title p{margin:0;color:#87938b;font-size:10px}
+.sim3d-model-card{margin:18px 0;padding:15px;border-radius:8px;background:#f3f7f4;border:1px solid #e2ebe4}
+.sim3d-model-card small{display:block;color:#6e8b78;font-size:9px;font-weight:900;letter-spacing:1px}
+.sim3d-model-card strong{display:block;margin:7px 0;color:#244d36;font-size:13px}
+.sim3d-model-card p{margin:0;color:#718078;font-size:11px;line-height:1.65}
+.sim3d-section-title{margin:20px 0 12px;font-size:10px;font-weight:950;letter-spacing:1px}
+.sim3d-guide{display:grid;gap:13px}
+.sim3d-guide div{display:flex;gap:10px;align-items:flex-start}
+.sim3d-guide b{flex:0 0 25px;height:25px;display:grid;place-items:center;border-radius:5px;background:#edf4ef;color:#36724e;font-size:9px}
+.sim3d-guide p{margin:2px 0 0;color:#68776d;font-size:11px;line-height:1.6}
+.sim3d-notice{margin-top:20px;padding:13px;border-left:3px solid #c5a568;background:#faf8f1}
+.sim3d-notice strong{font-size:9px;color:#876a36;letter-spacing:1px}
+.sim3d-notice p{margin:6px 0 0;color:#756e5e;font-size:10px;line-height:1.65}
+.sim3d-bottom{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:18px}
+.sim3d-feature{padding:17px;border:1px solid #e1e9e3;border-radius:9px;background:#fff}
+.sim3d-feature span{font-size:9px;color:#43805a;font-weight:900;letter-spacing:1px}
+.sim3d-feature h3{margin:8px 0 5px;font-size:12px;color:#254633}
+.sim3d-feature p{margin:0;color:#77837b;font-size:10px;line-height:1.6}
+@media(max-width:900px){.sim3d-layout{grid-template-columns:1fr}.sim3d-stage{height:430px}}
+@media(max-width:600px){.sim3d-page{width:calc(100% - 26px);padding:27px 0 42px}.sim3d-head{align-items:flex-start;flex-direction:column}.sim3d-stage{height:340px}.sim3d-bottom{grid-template-columns:1fr}.sim3d-bar{padding:0 11px;font-size:9px}}

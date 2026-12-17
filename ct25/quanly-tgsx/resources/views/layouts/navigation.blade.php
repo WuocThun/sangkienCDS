@@ -11,11 +11,45 @@
                 </div>
 
                 <!-- Navigation Links -->
-                <div class="hidden space-x-8 sm:-my-px sm:ms-10 sm:flex">
-                    <x-nav-link :href="route('dashboard')" :active="request()->routeIs('dashboard')">
-                        {{ __('Dashboard') }}
-                    </x-nav-link>
-                </div>
+                
+<div class="hidden space-x-8 sm:-my-px sm:ms-10 sm:flex">
+
+    <x-nav-link
+        :href="route('dashboard')"
+        :active="request()->routeIs('dashboard')">
+        Tổng quan
+    </x-nav-link>
+
+    <x-nav-link
+        :href="route('tgsx.google-sheets')"
+        :active="request()->routeIs('tgsx.google-sheets')">
+        Quản lý TGSX
+    </x-nav-link>
+
+    @if(in_array(auth()->user()->role, ['admin', 'c25'], true))
+
+        <x-nav-link
+            :href="route('tgsx.approvals.index')"
+            :active="request()->routeIs('tgsx.approvals.*')">
+            Duyệt đề nghị
+        </x-nav-link>
+
+    @endif
+
+    <x-nav-link
+        :href="route('tgsx.reports')"
+        :active="request()->routeIs('tgsx.reports')">
+        Báo cáo
+    </x-nav-link>
+
+    <x-nav-link
+        :href="route('tgsx.monthly-comparison')"
+        :active="request()->routeIs('tgsx.monthly-comparison')">
+        So sánh tháng
+    </x-nav-link>
+
+</div>
+
             </div>
 
             <!-- Settings Dropdown -->

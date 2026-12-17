@@ -11,11 +11,11 @@ class AdminSeeder extends Seeder
     public function run(): void
     {
         User::updateOrCreate(
-            ['email' => 'c25@d906.lu88'],
+            ['email' => 'b1c25@d906.lu88'],
             [
-                'name' => 'Quản trị hệ thống',
+                'name' => 'Trung đội 1',
                 'password' => Hash::make('123123123'),
-                'role' => 'admin',
+                'role' => 'user',
                 'unit_id' => null,
             ]
         );
